@@ -54,12 +54,24 @@
           <span class="nav__brand-short">AK</span>
         </a>
 
-        <nav class="nav__links" aria-label="Sections">
-          <a href="#work" class="nav__link link-reveal magnetic" data-strength="0.25">Work</a>
-          <a href="#experience" class="nav__link link-reveal magnetic" data-strength="0.25">Experience</a>
-          <a href="#stack" class="nav__link link-reveal magnetic" data-strength="0.25">Stack</a>
-          <a href="#contact" class="nav__link link-reveal magnetic" data-strength="0.25">Contact</a>
-        </nav>
+        <div class="nav__right">
+          <nav class="nav__links" aria-label="Sections">
+            <a href="#work" class="nav__link link-reveal magnetic" data-strength="0.25">Work</a>
+            <a href="#experience" class="nav__link link-reveal magnetic" data-strength="0.25">Experience</a>
+            <a href="#stack" class="nav__link link-reveal magnetic" data-strength="0.25">Stack</a>
+            <a href="#contact" class="nav__link link-reveal magnetic" data-strength="0.25">Contact</a>
+          </nav>
+          <button
+            class="nav__term magnetic"
+            type="button"
+            data-strength="0.15"
+            aria-label="Open terminal (Ctrl K)"
+            aria-controls="terminal"
+            aria-expanded="false"
+          >
+            &gt;_
+          </button>
+        </div>
       </div>
     </header>
 
@@ -69,7 +81,10 @@
           <div class="hero__meta mono">
             <span>Portfolio — 2026</span>
             <span class="hero__meta-mid">Full-Stack Web Developer (Bac+2)</span>
-            <span>33.8935° N, 5.5473° W</span>
+            <span class="hero__right">
+              <span>33.8935° N, 5.5473° W</span>
+              <time class="hero__time" data-clock datetime="">--:--:-- GMT+1</time>
+            </span>
           </div>
 
           <h1 class="hero__name" aria-label="Ayman Kehlaoui">
@@ -578,5 +593,35 @@
         </a>
       </div>
     </footer>
+
+    <div class="term" id="terminal" aria-hidden="true">
+      <div class="term__panel" role="dialog" aria-modal="true" aria-label="Interactive terminal">
+        <div class="term__bar">
+          <p class="term__title">visitor@kehlaoui — terminal</p>
+          <button class="term__close" type="button" data-term-close aria-label="Close terminal">
+            esc
+          </button>
+        </div>
+        <div class="term__body">
+          <div class="term__out" aria-live="polite"></div>
+          <form class="term__form" autocomplete="off">
+            <label class="term__prompt" for="term-input">visitor@kehlaoui:~$</label>
+            <span class="term__field">
+              <input
+                class="term__input"
+                id="term-input"
+                type="text"
+                name="command"
+                spellcheck="false"
+                autocapitalize="off"
+                autocomplete="off"
+                aria-label="Terminal command"
+              />
+              <span class="term__cursor" aria-hidden="true"></span>
+            </span>
+          </form>
+        </div>
+      </div>
+    </div>
   </body>
 </html>
