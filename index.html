@@ -1,64 +1,582 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Ayman Kehlaoui — Full-Stack Web Developer</title>
-  <style>
-    * { box-sizing: border-box; margin: 0; padding: 0; }
-    body {
-      font-family: system-ui, -apple-system, sans-serif;
-      background: #0d1117;
-      color: #e6edf3;
-      min-height: 100vh;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      padding: 24px;
-    }
-    .card {
-      max-width: 540px;
-      width: 100%;
-      background: #161b22;
-      border: 1px solid #30363d;
-      border-radius: 14px;
-      padding: 36px;
-    }
-    .tag {
-      display: inline-block;
-      font-family: monospace;
-      font-size: 13px;
-      color: #58a6ff;
-      background: rgba(88, 166, 255, 0.1);
-      padding: 4px 10px;
-      border-radius: 999px;
-      margin-bottom: 16px;
-    }
-    h1 { font-size: 28px; margin-bottom: 10px; }
-    p { color: #8b949e; line-height: 1.6; margin-bottom: 24px; }
-    .links { display: flex; gap: 12px; flex-wrap: wrap; }
-    a {
-      text-decoration: none;
-      color: #e6edf3;
-      background: #21262d;
-      border: 1px solid #30363d;
-      padding: 10px 16px;
-      border-radius: 8px;
-      font-size: 14px;
-      font-weight: 500;
-    }
-    a:hover { border-color: #58a6ff; color: #58a6ff; }
-  </style>
-</head>
-<body>
-  <div class="card">
-    <span class="tag">~/kehlaoui.is-a.dev</span>
-    <h1>Ayman Kehlaoui</h1>
-    <p>Full-Stack Web Developer building modern web apps with React, Laravel, Node.js, and SQL. Full portfolio launching soon.</p>
-    <div class="links">
-      <a href="https://github.com/ayman-kehlaoui" target="_blank">GitHub</a>
-      <a href="mailto:your-email@gmail.com">Contact</a>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ayman Kehlaoui — Full-Stack Web Developer</title>
+    <meta
+      name="description"
+      content="Portfolio of Ayman Kehlaoui, Full-Stack Web Developer (Bac+2) in Meknès, Morocco. React, Laravel, PHP, Python and SQL."
+    />
+    <meta name="theme-color" content="#0E0E0E" />
+    <meta property="og:title" content="Ayman Kehlaoui — Full-Stack Web Developer" />
+    <meta property="og:description" content="Full-Stack Web Developer (Bac+2) — Meknès, Morocco." />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://kehlaoui.is-a.dev" />
+    <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=JetBrains+Mono:wght@400;500&family=Syne:wght@600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+    <script>
+      document.documentElement.classList.add('js')
+    </script>
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <div class="intro" aria-hidden="true">
+      <div class="shell intro__inner">
+        <span>Ayman Kehlaoui</span>
+        <span>Portfolio — 2026</span>
+      </div>
     </div>
-  </div>
-</body>
+
+    <div class="cursor" aria-hidden="true">
+      <div class="cursor__ring"></div>
+      <div class="cursor__dot"></div>
+    </div>
+
+    <div class="progress" aria-hidden="true"></div>
+
+    <header class="nav">
+      <div class="shell nav__inner">
+        <a
+          href="#top"
+          class="nav__brand magnetic"
+          data-strength="0.2"
+          aria-label="Ayman Kehlaoui — back to top"
+        >
+          <span class="nav__mark" aria-hidden="true"></span>
+          <span class="nav__brand-full">Ayman Kehlaoui</span>
+          <span class="nav__brand-short">AK</span>
+        </a>
+
+        <nav class="nav__links" aria-label="Sections">
+          <a href="#work" class="nav__link link-reveal magnetic" data-strength="0.25">Work</a>
+          <a href="#experience" class="nav__link link-reveal magnetic" data-strength="0.25">Experience</a>
+          <a href="#stack" class="nav__link link-reveal magnetic" data-strength="0.25">Stack</a>
+          <a href="#contact" class="nav__link link-reveal magnetic" data-strength="0.25">Contact</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero" id="top">
+        <div class="shell hero__inner">
+          <div class="hero__meta mono">
+            <span>Portfolio — 2026</span>
+            <span class="hero__meta-mid">Full-Stack Web Developer (Bac+2)</span>
+            <span>33.8935° N, 5.5473° W</span>
+          </div>
+
+          <h1 class="hero__name" aria-label="Ayman Kehlaoui">
+            <span class="hero__line hero__line--first" aria-hidden="true">
+              <span class="hero__line-shift">
+                <span class="hero__line-text">Ayman</span>
+              </span>
+            </span>
+            <span class="hero__line hero__line--second" aria-hidden="true">
+              <span class="hero__line-shift">
+                <span class="hero__line-text">Kehlaoui</span>
+              </span>
+            </span>
+          </h1>
+
+          <div class="hero__body">
+            <p class="hero__bio">
+              2nd-year Technicien Spécialisé en Développement Digital (Full-Stack Web) student at
+              ISTAG Bab Tizimi (OFPPT). I build full-stack web apps, compete in algorithmic and
+              bot programming tournaments, and like clean, pragmatic code that actually ships.
+            </p>
+
+            <div class="hero__actions">
+              <a href="#work" class="btn btn--solid magnetic" data-strength="0.35">
+                <span>See selected work</span>
+                <svg
+                  width="15"
+                  height="15"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.5"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <path d="M12 5v14M5 12l7 7 7-7" />
+                </svg>
+              </a>
+
+              <a
+                href="mailto:kehlaouiayman@gmail.com"
+                class="hero__mail magnetic"
+                data-strength="0.2"
+              >
+                <span class="link-reveal">kehlaouiayman@gmail.com</span>
+                <svg
+                  width="15"
+                  height="15"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.5"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <path d="M7 17 17 7M7 7h10v10" />
+                </svg>
+              </a>
+            </div>
+          </div>
+
+          <dl class="hero__facts">
+            <div class="hero__fact">
+              <dt class="eyebrow">Role</dt>
+              <dd>Full-Stack Web Developer (Bac+2)</dd>
+            </div>
+            <div class="hero__fact">
+              <dt class="eyebrow">Study</dt>
+              <dd>
+                2nd-year Technicien Spécialisé en Développement Digital (Full-Stack Web), ISTAG Bab
+                Tizimi (OFPPT) — 15.50/20 first-year average
+              </dd>
+            </div>
+            <div class="hero__fact">
+              <dt class="eyebrow">Next</dt>
+              <dd>Node.js Professional Internship, URIKA CLOUD — Jan 2027</dd>
+            </div>
+          </dl>
+        </div>
+      </section>
+
+      <div class="marquee" aria-hidden="true">
+        <div class="marquee__track">
+          <div class="marquee__group">
+            <span class="marquee__item">HTML5<span class="marquee__mark"></span></span>
+            <span class="marquee__item">CSS3<span class="marquee__mark"></span></span>
+            <span class="marquee__item">JavaScript (ES6+)<span class="marquee__mark"></span></span>
+            <span class="marquee__item">React<span class="marquee__mark"></span></span>
+            <span class="marquee__item">Redux Toolkit<span class="marquee__mark"></span></span>
+            <span class="marquee__item">Bootstrap<span class="marquee__mark"></span></span>
+            <span class="marquee__item">PHP<span class="marquee__mark"></span></span>
+            <span class="marquee__item">Python<span class="marquee__mark"></span></span>
+            <span class="marquee__item">SQL / MySQL<span class="marquee__mark"></span></span>
+            <span class="marquee__item">Supabase<span class="marquee__mark"></span></span>
+            <span class="marquee__item">Git / GitHub<span class="marquee__mark"></span></span>
+            <span class="marquee__item">Jira<span class="marquee__mark"></span></span>
+          </div>
+        </div>
+      </div>
+
+      <section class="section" id="work" aria-labelledby="work-title">
+        <div class="shell section__inner">
+          <div class="section-head" data-reveal>
+            <div>
+              <p class="section-head__label">
+                <span class="dot" aria-hidden="true"></span>
+                <span class="eyebrow">01 / Selected work</span>
+              </p>
+              <h2 class="section-title" id="work-title">Selected projects</h2>
+            </div>
+            <p class="section-head__meta mono">(04) Projects — 2026</p>
+          </div>
+
+          <ol class="projects">
+            <li class="project" data-reveal>
+              <span class="project__index mono">01</span>
+              <div class="project__main">
+                <h3 class="project__title">MoveIn</h3>
+                <p class="project__summary">
+                  Airbnb-style real estate rental and sales platform with an on-demand
+                  furniture-moving service.
+                </p>
+                <ul class="project__stack mono">
+                  <li>React</li>
+                  <li>Laravel</li>
+                  <li>Inertia</li>
+                  <li>MySQL</li>
+                  <li>Supabase</li>
+                </ul>
+              </div>
+              <div class="project__meta">
+                <span class="project__status mono">PRIVATE</span>
+                <span class="project__year mono">2026</span>
+              </div>
+            </li>
+
+            <li class="project" data-reveal>
+              <span class="project__index mono">02</span>
+              <div class="project__main">
+                <h3 class="project__title">0Waste / BarakaLoop</h3>
+                <p class="project__summary">
+                  Surplus food rescue and recyclable waste collection platform. Connects bakeries
+                  and cafés with users who collect what is left.
+                </p>
+                <ul class="project__stack mono">
+                  <li>React</li>
+                  <li>Supabase</li>
+                </ul>
+              </div>
+              <div class="project__meta">
+                <span class="project__status mono">PRIVATE</span>
+                <span class="project__year mono">2026</span>
+              </div>
+            </li>
+
+            <li class="project" data-reveal>
+              <span class="project__index mono">03</span>
+              <div class="project__main">
+                <h3 class="project__title">Python Chess Assistant</h3>
+                <p class="project__summary">Modular desktop chess assistant built in Python.</p>
+                <ul class="project__stack mono">
+                  <li>Python</li>
+                </ul>
+              </div>
+              <div class="project__meta">
+                <span class="project__status mono">PRIVATE</span>
+                <span class="project__year mono">2026</span>
+              </div>
+            </li>
+
+            <li class="project" data-reveal>
+              <span class="project__index mono">04</span>
+              <div class="project__main">
+                <h3 class="project__title">Web Mini-Games</h3>
+                <p class="project__summary">
+                  Two browser mini-games: a car wash simulator and a Geometry Dash clone.
+                </p>
+                <ul class="project__stack mono">
+                  <li>HTML5</li>
+                  <li>CSS3</li>
+                  <li>JavaScript</li>
+                </ul>
+              </div>
+              <div class="project__meta">
+                <span class="project__status mono">PRIVATE</span>
+                <span class="project__year mono">2026</span>
+              </div>
+            </li>
+          </ol>
+        </div>
+      </section>
+
+      <section class="section" id="experience" aria-labelledby="experience-title">
+        <div class="shell section__inner">
+          <div class="section-head" data-reveal>
+            <div>
+              <p class="section-head__label">
+                <span class="dot" aria-hidden="true"></span>
+                <span class="eyebrow">02 / Experience</span>
+              </p>
+              <h2 class="section-title" id="experience-title">Experience &amp; highlights</h2>
+            </div>
+            <p class="section-head__meta mono">(05) Entries — 2026 / 2027</p>
+          </div>
+
+          <ol class="xp">
+            <li class="xp__row" data-reveal>
+              <span class="xp__index mono">01</span>
+              <div class="xp__org">
+                <h3 class="xp__name">Saiket Systems</h3>
+                <p class="xp__role">Web Development Intern (Remote)</p>
+              </div>
+              <p class="xp__detail mono">Internship</p>
+              <p class="xp__period mono">Nov — Dec 2026</p>
+            </li>
+
+            <li class="xp__row" data-reveal>
+              <span class="xp__index mono">02</span>
+              <div class="xp__org">
+                <h3 class="xp__name">URIKA CLOUD</h3>
+                <p class="xp__role">Incoming Node.js Professional Intern (Online)</p>
+              </div>
+              <p class="xp__detail mono">
+                <span class="xp__flag" aria-hidden="true"></span>
+                Upcoming
+              </p>
+              <p class="xp__period mono">Jan 2027</p>
+            </li>
+
+            <li class="xp__row" data-reveal>
+              <span class="xp__index mono">03</span>
+              <div class="xp__org">
+                <h3 class="xp__name">Enactus ISTAG Bab Tizimi</h3>
+                <p class="xp__role">Front-End Web Developer</p>
+              </div>
+              <p class="xp__detail mono">Student organization</p>
+              <p class="xp__period mono">2026</p>
+            </li>
+
+            <li class="xp__row" data-reveal>
+              <span class="xp__index mono">04</span>
+              <div class="xp__org">
+                <h3 class="xp__name">Datheon PlayLabs Arena</h3>
+                <p class="xp__role">OOP &amp; System Design Virtual Internship</p>
+              </div>
+              <p class="xp__detail mono">Rank #16, 140 pts — Cohort #1</p>
+              <p class="xp__period mono">Dec 2026</p>
+            </li>
+
+            <li class="xp__row" data-reveal>
+              <span class="xp__index mono">05</span>
+              <div class="xp__org">
+                <h3 class="xp__name">ODC Champions 2026</h3>
+                <p class="xp__role">Algorithmic &amp; Bot Programming Qualifiers</p>
+              </div>
+              <p class="xp__detail mono">56th in Africa</p>
+              <p class="xp__period mono">Dec 2026</p>
+            </li>
+          </ol>
+        </div>
+      </section>
+
+      <section class="section" id="stack" aria-labelledby="stack-title">
+        <div class="shell section__inner">
+          <div class="section-head" data-reveal>
+            <div>
+              <p class="section-head__label">
+                <span class="dot" aria-hidden="true"></span>
+                <span class="eyebrow">03 / Stack</span>
+              </p>
+              <h2 class="section-title" id="stack-title">Tools I build with</h2>
+            </div>
+            <p class="section-head__meta mono">Core (12) — Learning (02)</p>
+          </div>
+
+          <div class="stack__block">
+            <div class="stack__label" data-reveal>
+              <span class="dot dot--ink" aria-hidden="true"></span>
+              <h3 class="stack__label-title">Core</h3>
+              <p class="stack__label-count mono">12 items</p>
+            </div>
+
+            <ul class="stack__list">
+              <li class="stack__item" data-reveal>
+                <span class="stack__num mono">01</span>
+                <span class="stack__name">HTML5</span>
+              </li>
+              <li class="stack__item" data-reveal>
+                <span class="stack__num mono">02</span>
+                <span class="stack__name">CSS3</span>
+              </li>
+              <li class="stack__item" data-reveal>
+                <span class="stack__num mono">03</span>
+                <span class="stack__name">JavaScript (ES6+)</span>
+              </li>
+              <li class="stack__item" data-reveal>
+                <span class="stack__num mono">04</span>
+                <span class="stack__name">React</span>
+              </li>
+              <li class="stack__item" data-reveal>
+                <span class="stack__num mono">05</span>
+                <span class="stack__name">Redux Toolkit</span>
+              </li>
+              <li class="stack__item" data-reveal>
+                <span class="stack__num mono">06</span>
+                <span class="stack__name">Bootstrap</span>
+              </li>
+              <li class="stack__item" data-reveal>
+                <span class="stack__num mono">07</span>
+                <span class="stack__name">PHP</span>
+              </li>
+              <li class="stack__item" data-reveal>
+                <span class="stack__num mono">08</span>
+                <span class="stack__name">Python</span>
+              </li>
+              <li class="stack__item" data-reveal>
+                <span class="stack__num mono">09</span>
+                <span class="stack__name">SQL / MySQL</span>
+              </li>
+              <li class="stack__item" data-reveal>
+                <span class="stack__num mono">10</span>
+                <span class="stack__name">Supabase</span>
+              </li>
+              <li class="stack__item" data-reveal>
+                <span class="stack__num mono">11</span>
+                <span class="stack__name">Git / GitHub</span>
+              </li>
+              <li class="stack__item" data-reveal>
+                <span class="stack__num mono">12</span>
+                <span class="stack__name">Jira</span>
+              </li>
+            </ul>
+          </div>
+
+          <div class="stack__block">
+            <div class="stack__label" data-reveal>
+              <span class="dot" aria-hidden="true"></span>
+              <h3 class="stack__label-title">Currently learning</h3>
+              <p class="stack__label-count mono">02 items</p>
+            </div>
+
+            <ul class="stack__list">
+              <li class="stack__item" data-reveal>
+                <span class="stack__num mono">01</span>
+                <span class="stack__name">Laravel</span>
+              </li>
+              <li class="stack__item" data-reveal>
+                <span class="stack__num mono">02</span>
+                <span class="stack__name">Node.js / Express.js</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="contact" aria-labelledby="contact-title">
+        <div class="shell section__inner">
+          <div class="section-head" data-reveal>
+            <div>
+              <p class="section-head__label">
+                <span class="dot" aria-hidden="true"></span>
+                <span class="eyebrow">04 / Contact</span>
+              </p>
+              <h2 class="section-title" id="contact-title">Get in touch</h2>
+            </div>
+            <p class="section-head__meta mono">Meknès, Morocco — 33.8935° N, 5.5473° W</p>
+          </div>
+
+          <div class="contact__lead" data-reveal>
+            <a
+              href="mailto:kehlaouiayman@gmail.com"
+              class="contact__email magnetic"
+              data-strength="0.16"
+            >
+              <span class="contact__email-text">kehlaouiayman@gmail.com</span>
+              <svg
+                class="contact__email-icon"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.1"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <path d="M7 17 17 7M7 7h10v10" />
+              </svg>
+            </a>
+          </div>
+
+          <ul class="contact__links">
+            <li>
+              <p class="eyebrow">GitHub</p>
+              <a
+                href="https://github.com/ayman-kehlaoui"
+                target="_blank"
+                rel="noreferrer"
+                class="contact__link magnetic"
+                data-strength="0.2"
+              >
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true">
+                  <path
+                    d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0 0 16 8c0-4.42-3.58-8-8-8Z"
+                  />
+                </svg>
+                <span class="link-reveal">github.com/ayman-kehlaoui</span>
+              </a>
+            </li>
+
+            <li>
+              <p class="eyebrow">Phone</p>
+              <a href="tel:+212694142908" class="contact__link magnetic" data-strength="0.2">
+                <svg
+                  width="16"
+                  height="16"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.5"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <path
+                    d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.9.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"
+                  />
+                </svg>
+                <span class="link-reveal">+212 694 142 908</span>
+              </a>
+            </li>
+
+            <li>
+              <p class="eyebrow">Domain</p>
+              <a
+                href="https://kehlaoui.is-a.dev"
+                target="_blank"
+                rel="noreferrer"
+                class="contact__link magnetic"
+                data-strength="0.2"
+              >
+                <svg
+                  width="16"
+                  height="16"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.5"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <circle cx="12" cy="12" r="9" />
+                  <path d="M3 12h18" />
+                  <path d="M12 3a14 14 0 0 1 0 18 14 14 0 0 1 0-18" />
+                </svg>
+                <span class="link-reveal">kehlaoui.is-a.dev</span>
+              </a>
+            </li>
+
+            <li>
+              <p class="eyebrow">Based in</p>
+              <p class="contact__static">
+                <svg
+                  width="16"
+                  height="16"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.5"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z" />
+                  <circle cx="12" cy="10" r="3" />
+                </svg>
+                <span>Meknès, Morocco</span>
+              </p>
+            </li>
+          </ul>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="shell footer__inner">
+        <p>© 2026 Ayman Kehlaoui</p>
+        <p class="footer__mid">HTML · CSS · JavaScript</p>
+        <a href="#top" class="footer__top magnetic" data-strength="0.3">
+          <span class="link-reveal">Back to top</span>
+          <svg
+            width="13"
+            height="13"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.5"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            aria-hidden="true"
+          >
+            <path d="M12 19V5M5 12l7-7 7 7" />
+          </svg>
+        </a>
+      </div>
+    </footer>
+  </body>
 </html>
