@@ -1151,6 +1151,22 @@ html.has-cursor * {
   color: var(--ink-50);
 }
 
+.footer__links {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.4rem 1.1rem;
+}
+
+.footer__link {
+  color: var(--ink-70);
+  transition: color 0.3s var(--ease);
+}
+
+.footer__link:hover {
+  color: var(--ink);
+}
+
 .footer__top {
   gap: 0.45rem;
   color: var(--ink-70);
@@ -1634,6 +1650,7 @@ html.has-cursor .term__close {
   .contact__email-icon,
   .contact__link,
   .footer__top,
+  .footer__link,
   .nav__link,
   .cursor__ring,
   .project,
